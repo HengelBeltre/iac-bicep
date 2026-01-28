@@ -1,0 +1,5 @@
+az deployment group create --resource-group bicep-exercise --template-file main.bicep
+
+az deployment group list --resource-group bicep-exercise
+
+az deployment group create --resource-group bicep-exercise --template-file main.bicep --parameters environmentType=nonprod
